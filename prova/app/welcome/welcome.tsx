@@ -47,7 +47,7 @@ export function Welcome() {
 
       <div className="flex justify-between p-4">
 
-        <div className="  mx-auto  w-190 items-center  gap-x-4 rounded-xl bg-white p-6 shadow-lg outline outline-black/5 dark:bg-slate-800 dark:shadow-none dark:-outline-offset-1 dark:outline-white/10">
+        <div className="  mx-auto  w-180 items-center  gap-x-4 rounded-xl bg-white p-6 shadow-lg outline outline-black/5 dark:bg-slate-800 dark:shadow-none dark:-outline-offset-1 dark:outline-white/10">
           <h1 className="text-2xl font-bold p-3">Atividades Recentes</h1>
 
           <div className="border-b-2 p-1.5 flex justify-between items-center">
@@ -100,7 +100,7 @@ export function Welcome() {
 
         </div>
 
-        <div className=" text-white mx-auto flex-col   w-150  gap-x-4 rounded-xl bg-gray-900 p-6 shadow-lg outline outline-black/5 dark:bg-slate-800 dark:shadow-none dark:-outline-offset-1 dark:outline-white/10">
+        <div className=" text-white mx-auto flex-col   w-145  gap-x-4 rounded-xl bg-gray-900 p-6 shadow-lg outline outline-black/5 dark:bg-slate-800 dark:shadow-none dark:-outline-offset-1 dark:outline-white/10">
           
           <div>
             <h1 className="text-2xl font-bold">Progresso Semanal</h1>
